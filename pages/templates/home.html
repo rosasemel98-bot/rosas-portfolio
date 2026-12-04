@@ -1,0 +1,184 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Emel C. Rosas, Computer Science student and web enthusiast.">
+  <title>Emel C. Rosas | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'portfolio/css/styles.css' %}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="page-shell nav-wrap">
+      <a class="wordmark" href="#top"><span class="wordmark-mark">E</span><span>Emel C. Rosas</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#top">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-shell hero" aria-labelledby="hero-title">
+      <div class="hero-orbit" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="eyebrow">Computer science student · Palawan State University</span>
+        <h1 id="hero-title"><span>Designing with</span><span>curiosity,</span><em>building for the web.</em></h1>
+        <p class="hero-copy">Hi, I'm Emel — a Computer Science student exploring thoughtful design, technology, and useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">View my work <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-topics"><span>UI design</span><span>Web development</span><span>Always learning</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-tool hero-tool--figma"><img src="{% static 'portfolio/img/figma.svg' %}" alt=""></div>
+        <div class="hero-tool hero-tool--photoshop"><img src="{% static 'portfolio/img/photoshop.svg' %}" alt=""></div>
+        <div class="hero-tool hero-tool--django"><img src="{% static 'portfolio/img/django.svg' %}" alt=""></div>
+        <div class="hero-tool hero-tool--javascript"><img src="{% static 'portfolio/img/javascript.svg' %}" alt=""></div>
+        <div class="portrait-wrap">
+          <div class="portrait-card">
+            <img src="{% static 'portfolio/img/emel-rosas.jpg' %}" alt="Portrait of Emel C. Rosas" width="720" height="960" fetchpriority="high">
+            <div class="portrait-label"><span>Emel C. Rosas</span><span>Ransang · Rizal · Palawan</span></div>
+          </div>
+          <div class="portrait-stamp"><span>Learning<br>&amp; growing<br>every day</span></div>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#about"><span>Scroll to discover</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 9 6 6 6-6"/></svg></a>
+    </section>
+
+    <section class="page-shell intro-strip" aria-label="A little about Emel">
+      <div class="intro-item" data-reveal><strong>People first</strong><p>Thoughtful, approachable digital experiences.</p></div>
+      <div class="intro-item" data-reveal><strong>Design meets code</strong><p>Creative ideas shaped with practical technology.</p></div>
+      <div class="intro-item" data-reveal><strong>Always curious</strong><p>Growing through new ideas, skills, and experiences.</p></div>
+    </section>
+
+    <section class="page-shell section" id="about" aria-labelledby="about-title">
+      <div class="section-topline"><span class="eyebrow">A little introduction</span><span class="section-index">01 / ABOUT</span></div>
+      <div class="about-grid">
+        <h2 class="section-heading" id="about-title" data-reveal>Hi, I'm Emel <em>— nice to meet you.</em></h2>
+        <div>
+          <div class="about-lead" data-reveal>
+            <p>I'm pursuing a Bachelor of Science in Computer Science at Palawan State University. I'm passionate about technology, creativity, and discovering what thoughtful web design can make possible.</p>
+            <p>I enjoy exploring new ideas, strengthening my skills, and creating useful digital experiences. My goal is to keep learning and build a future in technology, one meaningful step at a time.</p>
+          </div>
+          <dl class="about-facts">
+            <div class="fact" data-reveal><dt>Education</dt><dd>BS Computer Science<br>Palawan State University</dd></div>
+            <div class="fact" data-reveal><dt>Focus</dt><dd>Website &amp; UI design</dd></div>
+            <div class="fact" data-reveal><dt>Based in</dt><dd>Ransang, Rizal<br>Palawan, Philippines</dd></div>
+            <div class="fact" data-reveal><dt>Interested in</dt><dd>Design, technology &amp; learning</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="hobbies" aria-labelledby="hobbies-title">
+      <div class="hobbies-inner">
+        <div class="section-topline"><span class="eyebrow">Beyond the screen</span><span class="section-index">02 / OFF HOURS</span></div>
+        <div class="hobbies-header">
+          <h2 class="section-heading" id="hobbies-title" data-reveal>A few things that <em>make me me.</em></h2>
+          <p>When I'm not studying or exploring technology, I make room for the little things that help me unwind and recharge.</p>
+        </div>
+        <div class="hobby-grid">
+          <article class="hobby-card" data-reveal>
+            <span class="hobby-number">01 — PLAY</span>
+            <span class="hobby-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M37 24h46c9 0 15 6 18 15l8 24c3 9-7 16-14 10L78 61H42L25 73c-7 6-17-1-14-10l8-24c3-9 9-15 18-15Z"/><path d="M38 38v18M29 47h18"/><circle cx="80" cy="42" r="2" fill="currentColor"/><circle cx="91" cy="52" r="2" fill="currentColor"/></svg>
+            </span>
+            <h3>Online games</h3><p>A fun way to relax, connect with people, and enjoy teamwork, strategy, and problem-solving.</p>
+          </article>
+          <article class="hobby-card" data-reveal>
+            <span class="hobby-number">02 — MAKE</span>
+            <span class="hobby-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M37 36c-6-6 7-9 1-16m20 16c-6-6 7-9 1-16"/><path d="M24 43h66a4 4 0 0 1 4 4v2a30 30 0 0 1-30 30H50a30 30 0 0 1-30-30v-2a4 4 0 0 1 4-4Z"/><path d="M93 49h12a8 8 0 0 1 0 16h-9M34 57h42M45 87h30"/></svg>
+            </span>
+            <h3>Cooking</h3><p>I love trying recipes, exploring new flavors, and turning simple ingredients into something delicious and creative.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-shell section work-section" id="work" aria-labelledby="work-title">
+      <div class="section-topline"><span class="eyebrow">Thesis capstone project</span><span class="section-index">03 / WORK</span></div>
+      <div class="work-heading">
+        <h2 class="section-heading" id="work-title" data-reveal>Scholarships, made <em>easier to navigate.</em></h2>
+        <p>ScholarHub brings scholarship discovery, online applications, and status tracking together for students at Palawan State University Rizal Campus.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-card--featured" data-reveal>
+          <a class="work-art" href="https://psuscholarhub.netlify.app/" target="_blank" rel="noopener noreferrer">
+            <span class="browser-chrome"><span class="browser-dots"><span></span><span></span><span></span></span><span class="browser-url">psuscholarhub.netlify.app</span></span>
+            <img src="{% static 'portfolio/img/scholarhub-overview.jpg' %}" alt="ScholarHub website overview" loading="lazy" decoding="async">
+          </a>
+          <div class="work-meta">
+            <span>Thesis capstone · Palawan State University Rizal Campus</span><h3>ScholarHub</h3>
+            <p class="project-summary">An online scholarship monitoring system designed to help students find opportunities, apply, and follow application status.</p>
+            <div class="project-features"><span>Find scholarships</span><span>Apply online</span><span>Track applications</span></div>
+            <a class="work-project-link" href="https://psuscholarhub.netlify.app/" target="_blank" rel="noopener noreferrer">Explore ScholarHub <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="toolkit section" id="toolkit" aria-labelledby="toolkit-title">
+      <div class="page-shell toolkit-grid">
+        <div class="toolkit-copy">
+          <div class="section-topline"><span class="eyebrow">My toolkit</span><span class="section-index">04 / SKILLS</span></div>
+          <h2 class="section-heading" id="toolkit-title" data-reveal>Tools for <em>ideas in motion.</em></h2>
+          <p>The tools I use to explore an idea, give it shape, and bring it to the screen.</p>
+        </div>
+        <div class="skill-groups">
+          <section class="skill-group" data-reveal><h3>Design</h3><div class="skill-items">
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/figma.svg' %}" alt=""><span>Figma</span></article>
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/photoshop.svg' %}" alt=""><span>Photoshop</span></article>
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/video-editing.svg' %}" alt=""><span>Video editing</span></article>
+          </div></section>
+          <section class="skill-group" data-reveal><h3>Development</h3><div class="skill-items">
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/django.svg' %}" alt=""><span>Django</span></article>
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/javascript.svg' %}" alt=""><span>JavaScript</span></article>
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/html5.svg' %}" alt=""><span>HTML</span></article>
+            <article class="skill-item"><img class="skill-logo" src="{% static 'portfolio/img/css3.svg' %}" alt=""><span>CSS</span></article>
+          </div></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-shell contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <span class="eyebrow">Say hello</span>
+          <h2 id="contact-title">Let's make something <em>meaningful.</em></h2>
+          <p>Have an idea, a question, or just want to connect? I'd love to hear from you.</p>
+          <div class="contact-details">
+            <a href="mailto:rosasemel98@gmail.com"><small>Email</small>rosasemel98@gmail.com</a>
+            <a href="tel:+639108369174"><small>Phone</small>+63 910 836 9174</a>
+            <span><small>Location</small>Ransang, Rizal, Palawan</span>
+          </div>
+        </div>
+        <form class="contact-form" method="post">
+          {% csrf_token %}
+          {% if messages %}{% for message in messages %}<p class="form-note">{{ message }}</p>{% endfor %}{% endif %}
+          <div class="form-field"><label for="{{ form.name.id_for_label }}">Your name</label>{{ form.name }}</div>
+          <div class="form-field"><label for="{{ form.email.id_for_label }}">Your email</label>{{ form.email }}</div>
+          <div class="form-field"><label for="{{ form.message.id_for_label }}">Your message</label>{{ form.message }}</div>
+          <button class="button" type="submit">Send message <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-shell site-footer">
+    <span>© <span id="year"></span> Emel C. Rosas · Made with curiosity.</span>
+    <a class="back-to-top" href="#top">Back to top ↑</a>
+  </footer>
+  <script src="{% static 'portfolio/js/site.js' %}" defer></script>
+</body>
+</html>

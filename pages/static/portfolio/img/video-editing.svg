@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Video editing</title>
+  <path d="M7 17h34v23H7z" fill="#7774e8" opacity=".14" />
+  <path d="M7 17h34v23H7zM7 17l3-10h34l-3 10M7 17l10-10m1 10L28 7m3 10L41 7" fill="none" stroke="#7774e8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" />
+  <path d="M20 24v10l9-5z" fill="#7774e8" />
+</svg>
